@@ -26,14 +26,14 @@
         cta: "알림 신청"
       },
       hero: {
-        eyebrow: "스파크랩 · 다음 배치 준비 중",
+        eyebrow: "스파크랩 · 2기 모집 12월 7일 오픈",
         title: { line1: "AI가", line2: "당신의 팀", line3: "입니다." },
         sub: "SparkClaw는 에이전틱 AI 시대의 1인 및 소규모 팀 창업가를 위한 스파크랩의 첫 프로그램입니다.",
-        ctaPrimary: "다음 배치 알림 신청",
+        ctaPrimary: "2기 모집 알림 신청",
         ctaSecondary: "프로그램 철학 읽기 →",
-        stat1: { label: "초기 투자 규모", value: "5천만 원 ~ 2억 원 <span class=\"tips-note\">(TIPS 프로그램 연계)</span>" },
+        stat1: { label: "초기 투자 규모", value: "1억 원 ~ 최대 2억 원 <span class=\"tips-note\">(TIPS 프로그램 연계)</span>" },
         stat2: { label: "지원 대상",     value: "1인 또는 소규모 팀의 AI 창업자" },
-        stat3: { label: "운영 방식",     value: "온라인/오프라인 오피스 아워 + 그룹세션 (워크샵/강의) + AI 커뮤니티 오프라인 밋업" }
+        stat3: { label: "운영 방식",     value: "100% 오프라인 그룹세션 (워크샵/강의/멘토링) + AI 커뮤니티 밋업" }
       },
       philosophy: {
         label: "01 — Philosophy",
@@ -62,7 +62,7 @@
         tagline: "창업 초기, 가장 필요한 것부터.",
         sub: "SparkClaw 참여 기업의 성장을 지원하기 위해 파트너사와 함께 AI 기업 맞춤형 크레딧 혜택을 제공합니다.",
         items: [
-          { title: "초기 투자",             value: "5천만 원 ~ 2억 원 <span class=\"tips-note\">(TIPS 프로그램 연계)</span>",  desc: "집중 부트캠프를 통과한 창업가 대상 초기 투자." },
+          { title: "초기 투자",             value: "1억 원 ~ 최대 2억 원 <span class=\"tips-note\">(TIPS 프로그램 연계)</span>",  desc: "집중 부트캠프를 통과한 창업가 대상 초기 투자." },
           { title: "AWS 크레딧",            value: "AI 인프라",     desc: "" },
           { title: "Anthropic Claude 크레딧", value: "AI 인프라",   desc: "" },
           { title: "GCP (Gemini)",          value: "AI 인프라",     desc: "" },
@@ -132,37 +132,55 @@
         label: "07 — FAQ",
         title: "자주 묻는 질문",
         items: [
+          { q: "지원 비용이 있나요?",
+            a: "지원 및 프로그램 참여에 드는 비용은 없습니다." },
           { q: "공동창업자 없이도 정말 지원할 수 있나요?",
-            a: "네, SparkClaw는 1인 창업가 혹은 소규모 팀을 위한 프로그램입니다. 팀이 없다는 것은 결격 사유가 아니라 프로그램의 전제입니다. AI 에이전트를 팀원처럼 설계하고 운용한 기록이 가장 중요한 평가 지표입니다." },
+            a: "네, SparkClaw는 1인 혹은 5인 이하의 창업가가 지원하는 프로그램입니다. 다만 고객 검증을 중시하는 스파크랩의 기본 선발 원칙은 SparkClaw에도 동일하게 적용됩니다." },
           { q: "아이디어 단계에서도 지원이 가능한가요?",
-            a: "가능합니다. 제품 완성도보다 ‘AI를 팀원처럼 활용한 맥락’을 중점적으로 평가합니다. MVP가 없다면 추후 지원서를 통해 어떤 에이전트 / 워크플로우를 구축해왔는지 구체적으로 기술해주세요." },
-          { q: "이번에 투자로 이어지지 않으면 어떻게 되나요?",
-            a: "Stage 2 · Stage 3 풀로 분류되어 후속 배치 프로그램 우선 지원 자격과 커뮤니티 멤버십이 유지됩니다. 한 번의 심사로 인연이 끊기지 않도록 설계되어 있습니다." },
-          { q: "온라인 중심인가요, 오프라인 모임도 있나요?",
-            a: "SparkClaw 프로그램은 온라인/오프라인의 다양한 워크샵과 강의 및 세션으로 이루어져 있습니다. 또한, AI 창업가 커뮤니티 형성을 위한 정기 오프라인 밋업을 진행할 예정입니다." },
+            a: "가능합니다. 해결하고자 하는 문제와 이를 풀어나가는 아이디어, 그리고 개발 중인 프로덕트를 지원서 내 데모 영상을 통해 소개해 주세요." },
+          { q: "법인이 없어도 지원할 수 있나요?",
+            a: "법인 설립 전인 예비창업자나 개인사업자도 지원할 수 있습니다. 다만 프로그램 종료 후 투자 대상으로 선정되시면, 투자 집행 전까지 법인으로 전환을 해주셔야 합니다." },
+          { q: "여러 서비스(아이템)로 지원할 수 있나요?",
+            a: "한 팀(지원자)당 하나의 아이템으로 1회만 지원할 수 있습니다. 현재 가장 집중하고 계시거나 성과가 뚜렷한 서비스로 지원해 주세요." },
+          { q: "직장을 다니면서(겸업) 참여할 수 있나요?",
+            a: "겸업 상태에서도 참여 가능합니다. 다만 2기는 100% 오프라인으로 운영되어, 세션 시간에 현장 참석이 필요합니다. 세션은 주 1~2회 오후 2시~5시를 중심으로 진행됩니다." },
           { q: "해외 창업가도 지원할 수 있나요?",
-            a: "한국 시장 진출 또는 한국 기반 창업 계획이 있다면 지원 가능합니다. 세부 자격 요건은 다음 배치 모집 공고를 통해 공개됩니다." },
-          { q: "1기 일정과 다음 배치 모집은 어떻게 되나요?",
-            a: "1기(2026)는 6월 지원서 접수와 서류 심사·인터뷰, 8월 초~10월 초 부트캠프를 거쳐 현재 본 프로그램(10월 말~12월 중순)이 진행 중입니다.<br>다음 배치 모집 일정은 확정되는 대로 ‘알림 신청’을 남겨주신 분들께 가장 먼저 안내해 드립니다." },
+            a: "네, 지원이 가능하며 서류 심사 통과 후 1:1 인터뷰 또한 영어로 진행 가능합니다. 다만 프로그램 세션은 한국어로만 진행되며 영어 지원은 제공되지 않습니다. 그리고 모든 세션이 오프라인으로 진행되므로 부트캠프 기간 동안 한국에서 참석이 가능하셔야 합니다." },
+          { q: "심사에서는 무엇을 중점적으로 보나요?",
+            a: "SparkClaw는 AI를 팀원처럼 활용하는 창업가를 찾는 프로그램으로, AI 활용 역량과 함께 해결하려는 고객 문제와 시장 검증을 균형 있게 살펴봅니다." },
+          { q: "제출한 지원서를 수정하거나 다시 제출할 수 있나요?",
+            a: "중복 제출은 불가하며, 다시 제출하시더라도 처음 제출하신 지원서로 심사가 진행됩니다.<br>제출 후 수정이나 보완이 필요하시면 지원서 마감 전까지 이메일(<a href=\"mailto:batch@sparklabs.co.kr\">batch@sparklabs.co.kr</a>)로 아래 내용을 보내주세요. 심사 시 함께 반영하겠습니다.<br>- 팀명(서비스명) / 대표자명<br>- 수정할 문항<br>- 수정 답변 또는 추가 자료(파일명에 팀명 또는 서비스명 기재)" },
+          { q: "마감 시각은 언제인가요?",
+            a: "2026년 12월 31일 목요일 23:59(KST)까지입니다. 마감 직전에는 접속이 몰려 오류가 발생할 수 있으니 여유 있게 제출해 주세요." },
+          { q: "온라인으로도 참여할 수 있나요?",
+            a: "SparkClaw 2기는 오리엔테이션, 워크숍, 멘토링, 밋업 등 모든 세션을 100% 오프라인으로 진행하며 온라인 참여는 지원하지 않습니다. 세션은 역삼역 인근(마루180·마루360 등)에서 진행되며, 세부 장소는 일정별로 안내드립니다." },
+          { q: "오프라인 세션에 참석하기 어려운 경우에도 지원할 수 있나요?",
+            a: "지원은 가능합니다. 다만 SparkClaw 2기는 오프라인 참여를 전제로 운영되어 온라인으로만 참여하실 수는 없습니다.<br>참가팀에게는 오프라인 세션의 녹화본이 제공되므로, 부득이하게 참석하지 못한 세션은 녹화본으로 확인하실 수 있습니다. 다만 녹화본으로 보시는 경우 프로그램에서 팀에 기대하는 방향이나 달성해야 할 마일스톤 등 주요 안내를 현장 참석자보다 늦게 전달받으실 수 있다는 점 참고 부탁드립니다." },
+          { q: "2기 일정은 어떻게 되나요?",
+            a: "지원서 접수는 12월 7일(월) 오전 10시부터 12월 31일(목) 23:59까지이며, 서류 심사(1월 4일~15일), 1:1 인터뷰(1월 18일~2월 5일), 최종 선발(2월 15일~19일)을 거쳐 3월 3일(수)부터 4월 28일(수)까지 부트캠프가 진행됩니다.<br>서류 결과는 모든 지원자에게 이메일로 개별 안내드립니다. 일정은 운영 상황에 따라 변경될 수 있으며, 변경 시 홈페이지와 이메일로 공지합니다." },
+          { q: "팀원과 함께 참석하거나 대신 참석할 수 있나요?",
+            a: "대표자와 C-level 팀원 1인의 동반 참석은 가능합니다. 다만 팀원 단독 대리 참석이나 세션마다 참석자가 바뀌는 교차 참석은 추천드리지 않습니다. 세션이 서로 연계되어 있어 같은 참석자가 전 과정에 참여해야 효과가 있습니다." },
           { q: "SparkClaw에서 제공되는 AI 크레딧은 언제 제공되나요?",
-            a: "심사 과정을 통과하여 부트캠프에 참여하는 팀들에게 단계별로 나누어 제공됩니다." }
+            a: "AI 크레딧은 부트캠프 시작 후 팀별 신청하신 순서대로 순차적으로 지급됩니다. 제공 규모와 신청 방법은 선발된 팀에 한하여 프로그램 오리엔테이션에서 안내드립니다." },
+          { q: "이번에 투자로 이어지지 않으면 어떻게 되나요?",
+            a: "Stage 2 · Stage 3 풀로 분류되어 후속 배치 프로그램 우선 지원 자격과 커뮤니티 멤버십이 유지됩니다. 한 번의 심사로 인연이 끊기지 않도록 설계되어 있습니다." }
         ]
       },
       apply: {
-        label: "Cohort 01 모집 마감",
+        label: "Cohort 02 · 12월 7일 오픈",
         title: { line1: "다음 배치 소식을 ", line2: "가장 먼저", line3: " 받아보세요." },
-        sub: "Cohort 01 모집이 마감되었습니다. 이메일을 남겨주시면 다음 배치 모집이 열릴 때 가장 먼저 알려드립니다."
+        sub: "SparkClaw 2기 지원서는 12월 7일(월) 오전 10시에 열립니다. 이메일을 남겨주시면 오픈 소식을 가장 먼저 알려드립니다."
       },
       timeline: {
         label: "Program Timeline",
-        title: "Cohort 01 일정",
-        sub: "SparkClaw 1기(2026)의 주요 일정입니다. 현재 본 프로그램이 진행 중입니다.",
+        title: "Cohort 02 일정",
+        sub: "SparkClaw 2기 주요 일정입니다. 일정은 운영 상황에 따라 일부 변경될 수 있습니다.",
         items: [
-          { date: "6월 8일 (월) ~ 6월 28일 (일)", title: "지원서 접수", desc: "6월 8일 자정 오픈, 6월 28일 자정 마감" },
-          { date: "6월 29일 (월) ~ 7월 10일 (금)", title: "서류 심사", desc: "제출된 지원서 기반 1차 심사 진행" },
-          { date: "7월 13일 (월) ~ 7월 24일 (금)", title: "1:1 인터뷰", desc: "서류 통과자 대상, 필요 시 개별 연락 예정" },
-          { date: "8월 초 ~ 10월 초", title: "부트캠프 프로그램", desc: "집중 부트캠프를 통한 검증 및 크레딧 제공" },
-          { date: "10월 말 ~ 12월 중순", title: "본 프로그램", desc: "최종 선발 후 본격적인 액셀러레이팅 진행" }
+          { date: "12월 7일 (월) ~ 12월 31일 (목)", title: "지원서 접수", desc: "12월 7일 오전 10시 오픈, 12월 31일 23:59 마감" },
+          { date: "1월 4일 (월) ~ 1월 15일 (금)", title: "서류 심사", desc: "제출된 지원서 기반 1차 심사, 결과는 전원 이메일 안내" },
+          { date: "1월 18일 (월) ~ 2월 5일 (금)", title: "1:1 인터뷰", desc: "서류 통과자 대상, 개별 연락 예정" },
+          { date: "2월 15일 (월) ~ 2월 19일 (금)", title: "최종 선발", desc: "최종 참여팀 확정 및 개별 안내" },
+          { date: "3월 3일 (수) ~ 4월 28일 (수)", title: "부트캠프", desc: "100% 오프라인 집중 부트캠프, AI 크레딧 제공" }
         ]
       },
       footer: {
@@ -185,14 +203,14 @@
         cta: "Get notified"
       },
       hero: {
-        eyebrow: "SparkLabs · Next batch in the works",
+        eyebrow: "SparkLabs · Cohort 02 opens Dec 7",
         title: { line1: "AI is", line2: " your team", line3: "." },
         sub: "SparkClaw is SparkLabs' first program built for solo founders and small teams in the age of Agentic AI.",
-        ctaPrimary: "Get notified first",
+        ctaPrimary: "Get notified for Cohort 02",
         ctaSecondary: "Read our thesis →",
-        stat1: { label: "Initial investment", value: "KRW 50M – 200M <span class=\"tips-note\">(via TIPS program)</span>" },
+        stat1: { label: "Initial investment", value: "KRW 100M – up to 200M <span class=\"tips-note\">(via TIPS program)</span>" },
         stat2: { label: "Who we back",        value: "Solo & small-team AI founders" },
-        stat3: { label: "Format",             value: "Office hours (online & offline) + group sessions (workshops & lectures) + AI community meetups" }
+        stat3: { label: "Format",             value: "100% in-person group sessions (workshops, lectures & mentoring) + AI community meetups" }
       },
       philosophy: {
         label: "01 — Philosophy",
@@ -221,7 +239,7 @@
         tagline: "The essentials — from day one.",
         sub: "Supporting the growth of SparkClaw companies — we offer tailored AI infrastructure credits in partnership with global leaders.",
         items: [
-          { title: "Seed investment",           value: "KRW 50M – 200M <span class=\"tips-note\">(via TIPS program)</span>",   desc: "Initial check for founders who complete the intensive bootcamp." },
+          { title: "Seed investment",           value: "KRW 100M – up to 200M <span class=\"tips-note\">(via TIPS program)</span>",   desc: "Initial check for founders who complete the intensive bootcamp." },
           { title: "AWS credits",               value: "AI infrastructure", desc: "" },
           { title: "Anthropic Claude credits",  value: "AI infrastructure", desc: "" },
           { title: "GCP (Gemini)",              value: "AI infrastructure", desc: "" },
@@ -291,37 +309,55 @@
         label: "07 — FAQ",
         title: "Frequently asked",
         items: [
+          { q: "Is there a fee to apply?",
+            a: "No. There is no cost to apply or to take part in the program." },
           { q: "Can I really apply without a co-founder?",
-            a: "Yes. SparkClaw is built for solo founders and small teams. Having no traditional team isn't a gap — it's the premise. What we evaluate most closely is how you've designed and orchestrated AI agents as teammates." },
+            a: "Yes. SparkClaw is for solo founders and teams of up to five. SparkLabs' core selection principle, a strong focus on customer validation, applies to SparkClaw as well." },
           { q: "Can I apply at the idea stage?",
-            a: "Yes. We care less about product polish and more about how you've worked with AI as a teammate. If there's no MVP yet, describe in your application the specific agents and workflows you've built." },
-          { q: "What if I don't receive investment this round?",
-            a: "You'll join our Stage 2 or Stage 3 pool, with priority access to future cohorts and ongoing community membership. A single decision never ends the relationship." },
-          { q: "Is the program fully online?",
-            a: "SparkClaw runs through a mix of online and offline workshops, lectures, and sessions. We also host regular offline meetups to build a working community of AI founders." },
+            a: "Yes. Use the demo video in your application to show the problem you're solving, your approach, and the product you're building." },
+          { q: "Do I need a registered company to apply?",
+            a: "No. Pre-incorporation founders and sole proprietors can apply. If you're selected for investment after the program, you'll need to incorporate before the investment is made." },
+          { q: "Can I apply with more than one product?",
+            a: "Each team (applicant) can apply once, with one product. Choose the one you're most focused on or that has the clearest traction." },
+          { q: "Can I take part while working another job?",
+            a: "Yes. Cohort 02 runs 100% in person, though, so you'll need to attend sessions on site. Sessions are held once or twice a week, mainly between 2 and 5 p.m." },
           { q: "Can international founders apply?",
-            a: "Yes — if your roadmap includes targeting or expanding into the Korean market." },
-          { q: "What happened in Cohort 01, and when is the next batch?",
-            a: "Cohort 01 (2026) took applications in June, ran screening and interviews, then a bootcamp from early August to early October. The main program is now underway (late October to mid-December).<br>Dates for the next batch will go first to everyone who signs up for notifications." },
-          { q: "When are the AI credits provided by SparkClaw distributed?",
-            a: "AI credits are distributed in stages to teams that pass the screening and join the bootcamp." }
+            a: "Yes. If you pass the application review, your 1:1 interview can be held in English. Program sessions, however, are in Korean only, with no English support. All sessions are in person, so you'll need to be in Korea for the bootcamp." },
+          { q: "What do you look for in the review?",
+            a: "SparkClaw looks for founders who work with AI as a teammate. We weigh your AI skills alongside the customer problem you're solving and how far you've validated the market." },
+          { q: "Can I edit or resubmit my application?",
+            a: "Duplicate submissions aren't accepted. If you submit again, we'll review your first application.<br>If you need to change or add something, email <a href=\"mailto:batch@sparklabs.co.kr\">batch@sparklabs.co.kr</a> before the deadline with the following, and we'll take it into account:<br>- Team (product) name / founder name<br>- The question you're updating<br>- Your revised answer or extra material (put your team or product name in the file name)" },
+          { q: "When is the deadline?",
+            a: "Thursday, December 31, 2026, 23:59 KST. Traffic spikes near the deadline can cause errors, so please submit early." },
+          { q: "Can I take part online?",
+            a: "Cohort 02 holds every session in person, including orientation, workshops, mentoring and meetups. Online participation isn't available. Sessions take place near Yeoksam Station (MARU180, MARU360 and others), and we'll share the venue for each session." },
+          { q: "Can I apply if I can't always attend sessions in person?",
+            a: "Yes, you can apply. Cohort 02 is built around in-person participation, though, so you can't take part online only.<br>Participating teams receive recordings of the in-person sessions, so you can catch up on any session you have to miss. If you rely on recordings, keep in mind that you may get key guidance, such as what the program expects of your team and the milestones to hit, later than those in the room." },
+          { q: "What is the Cohort 02 schedule?",
+            a: "Applications open Monday, December 7 at 10 a.m. and close Thursday, December 31 at 23:59 KST. Application review runs January 4–15, 1:1 interviews January 18 – February 5, and final selection February 15–19. The bootcamp runs from Wednesday, March 3 to Wednesday, April 28.<br>Every applicant will get their review result by email. Dates may change; if they do, we'll announce it on this site and by email." },
+          { q: "Can a teammate attend with me, or instead of me?",
+            a: "The founder may attend with one C-level teammate. We don't recommend a teammate attending alone, or rotating attendees between sessions. The sessions build on each other, so they work best when the same people attend throughout." },
+          { q: "When are SparkClaw's AI credits provided?",
+            a: "AI credits are issued after the bootcamp starts, in the order teams apply for them. Selected teams will learn the amounts and how to apply at the program orientation." },
+          { q: "What if I don't receive investment this round?",
+            a: "You'll join our Stage 2 or Stage 3 pool, with priority access to future cohorts and ongoing community membership. A single decision never ends the relationship." }
         ]
       },
       apply: {
-        label: "Cohort 01 · Applications Closed",
+        label: "Cohort 02 · Opens Dec 7",
         title: { line1: "Be the ", line2: "first to know", line3: " about the next batch." },
-        sub: "Cohort 01 applications have closed. Leave your email and we'll let you know the moment the next batch opens."
+        sub: "Applications for SparkClaw Cohort 02 open Monday, December 7 at 10 a.m. KST. Leave your email and we'll tell you the moment they open."
       },
       timeline: {
         label: "Program Timeline",
-        title: "Cohort 01 Schedule",
-        sub: "Key dates for SparkClaw's inaugural cohort (2026). The main program is now underway.",
+        title: "Cohort 02 Schedule",
+        sub: "Key dates for SparkClaw Cohort 02. Dates may shift slightly.",
         items: [
-          { date: "Jun 8 (Mon) – Jun 28 (Sun)", title: "Application Period", desc: "Opens midnight Jun 8, closes midnight Jun 28" },
-          { date: "Jun 29 (Mon) – Jul 10 (Fri)", title: "Application Review", desc: "First-round screening based on submitted applications" },
-          { date: "Jul 13 (Mon) – Jul 24 (Fri)", title: "1:1 Interviews", desc: "For shortlisted candidates; individual outreach as needed" },
-          { date: "Early Aug – Early Oct", title: "Bootcamp Program", desc: "Intensive bootcamp with SparkClaw credits provided" },
-          { date: "Late Oct – Mid Dec", title: "Main Program", desc: "Full accelerator program for final cohort members" }
+          { date: "Dec 7 (Mon) – Dec 31 (Thu)", title: "Application Period", desc: "Opens 10 a.m. Dec 7, closes 23:59 KST Dec 31" },
+          { date: "Jan 4 (Mon) – Jan 15 (Fri)", title: "Application Review", desc: "First-round screening; every applicant hears back by email" },
+          { date: "Jan 18 (Mon) – Feb 5 (Fri)", title: "1:1 Interviews", desc: "For shortlisted candidates; we'll reach out individually" },
+          { date: "Feb 15 (Mon) – Feb 19 (Fri)", title: "Final Selection", desc: "Cohort confirmed and teams notified" },
+          { date: "Mar 3 (Wed) – Apr 28 (Wed)", title: "Bootcamp", desc: "Intensive, fully in-person bootcamp with AI credits" }
         ]
       },
       footer: {

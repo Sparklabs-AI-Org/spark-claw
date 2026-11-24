@@ -137,6 +137,9 @@ button {
 }
 .btn:active { transform: translateY(1px) scale(.99); }
 .btn--sm { padding: 10px 18px; font-size: 14px; }
+.btn--xl { padding: 22px 44px; font-size: clamp(18px, 1.6vw, 21px); font-weight: 700; }
+.btn--xl::after { content: "→"; transition: transform .25s var(--spring); }
+.btn--xl:hover::after { transform: translateX(4px); }
 
 .btn--primary {
   background: var(--accent);
@@ -513,6 +516,7 @@ html[lang="en"] .hero__title { letter-spacing: -0.035em; }
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
+  align-items: center;
   margin-bottom: 72px;
 }
 
