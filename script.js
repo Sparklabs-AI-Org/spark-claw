@@ -23,13 +23,13 @@
         philosophy: "철학", benefits: "혜택", process: "프로세스", about: "스파크랩",
         news: "뉴스", insights: "인사이트", faq: "FAQ",
         program: "프로그램", updates: "소식",
-        cta: "알림 신청"
+        cta: "지원하기"
       },
       hero: {
-        eyebrow: "스파크랩 · 2기 모집 12월 7일 오픈",
+        eyebrow: "스파크랩 · 2기 모집 중 · 12월 31일 마감",
         title: { line1: "AI가", line2: "당신의 팀", line3: "입니다." },
         sub: "SparkClaw는 에이전틱 AI 시대의 1인 및 소규모 팀 창업가를 위한 스파크랩의 첫 프로그램입니다.",
-        ctaPrimary: "2기 모집 알림 신청",
+        ctaPrimary: "2기 지원하기",
         ctaSecondary: "프로그램 철학 읽기 →",
         stat1: { label: "초기 투자 규모", value: "1억 원 ~ 최대 2억 원 <span class=\"tips-note\">(TIPS 프로그램 연계)</span>" },
         stat2: { label: "지원 대상",     value: "1인 또는 소규모 팀의 AI 창업자" },
@@ -85,7 +85,7 @@
         title: "선발은 네 단계로 진행됩니다.",
         sub: "이번 심사에서 투자로 이어지지 않아도, SparkClaw 커뮤니티와의 인연은 이어집니다.",
         steps: [
-          { title: "온라인 지원",    desc: "모집 기간에 홈페이지에서 지원서를 작성하여 제출. 모집 전에는 상단의 알림 신청으로 오픈 소식을 먼저 받아보세요." },
+          { title: "온라인 지원",    desc: "모집 기간(12월 7일 ~ 12월 31일)에 홈페이지에서 지원서를 작성하여 제출." },
           { title: "서류 스크리닝",  desc: "학력 및 경력 무관, AI를 ‘팀원’처럼 운용한 방식을 중심으로 평가." },
           { title: "집중 부트캠프",  desc: "SparkClaw 크레딧 제공, 스파크랩 파트너들과 함께하는 몰입형 부트캠프 진행." },
           { title: "최종 투자 심사", desc: "통과 시 초기 투자 및 스파크랩 포트폴리오사 동일 혜택 제공." }
@@ -167,9 +167,9 @@
         ]
       },
       apply: {
-        label: "Cohort 02 · 12월 7일 오픈",
-        title: { line1: "다음 배치 소식을 ", line2: "가장 먼저", line3: " 받아보세요." },
-        sub: "SparkClaw 2기 지원서는 12월 7일(월) 오전 10시에 열립니다. 이메일을 남겨주시면 오픈 소식을 가장 먼저 알려드립니다."
+        label: "Cohort 02 · 12월 31일(목) 23:59 마감",
+        title: { line1: "SparkClaw 2기 ", line2: "지원서 접수", line3: " 중입니다." },
+        sub: "지원 비용은 없습니다. 아래 지원서를 작성해 12월 31일(목) 23:59까지 제출해 주세요."
       },
       timeline: {
         label: "Program Timeline",
@@ -185,7 +185,7 @@
       },
       footer: {
         tagline: "SparkClaw Powered by SparkLabs AI",
-        links: { sparklabs: "스파크랩", apply: "알림 신청", contact: "문의하기" },
+        links: { sparklabs: "스파크랩", apply: "지원하기", contact: "문의하기" },
         copy: "© 2026 SparkLabs. All rights reserved."
       }
     },
@@ -200,13 +200,13 @@
         philosophy: "Philosophy", benefits: "Benefits", process: "Process", about: "About",
         news: "News", insights: "Insights", faq: "FAQ",
         program: "Program", updates: "News",
-        cta: "Get notified"
+        cta: "Apply"
       },
       hero: {
-        eyebrow: "SparkLabs · Cohort 02 opens Dec 7",
+        eyebrow: "SparkLabs · Cohort 02 applications open · Close Dec 31",
         title: { line1: "AI is", line2: " your team", line3: "." },
         sub: "SparkClaw is SparkLabs' first program built for solo founders and small teams in the age of Agentic AI.",
-        ctaPrimary: "Get notified for Cohort 02",
+        ctaPrimary: "Apply for Cohort 02",
         ctaSecondary: "Read our thesis →",
         stat1: { label: "Initial investment", value: "KRW 100M – up to 200M <span class=\"tips-note\">(via TIPS program)</span>" },
         stat2: { label: "Who we back",        value: "Solo & small-team AI founders" },
@@ -262,7 +262,7 @@
         title: "Four steps, one clear path.",
         sub: "Not funded this round? Your relationship with the SparkClaw community doesn't end there.",
         steps: [
-          { title: "Online application", desc: "Submit the application on this site while applications are open. Until then, sign up above to hear first when they open." },
+          { title: "Online application", desc: "Submit the application on this site during the application period (Dec 7 – Dec 31)." },
           { title: "Screening",          desc: "Background and credentials don't matter. We focus on how you've operated AI as a teammate." },
           { title: "Intensive bootcamp", desc: "SparkClaw credits provided. A focused bootcamp alongside SparkLabs partners." },
           { title: "Investment decision", desc: "Founders who advance receive the initial check and the same benefits given to every SparkLabs portfolio company." }
@@ -344,9 +344,9 @@
         ]
       },
       apply: {
-        label: "Cohort 02 · Opens Dec 7",
-        title: { line1: "Be the ", line2: "first to know", line3: " about the next batch." },
-        sub: "Applications for SparkClaw Cohort 02 open Monday, December 7 at 10 a.m. KST. Leave your email and we'll tell you the moment they open."
+        label: "Cohort 02 · Closes Dec 31, 23:59 KST",
+        title: { line1: "Applications for ", line2: "Cohort 02", line3: " are open." },
+        sub: "There is no application fee. Fill out the form below and submit it by Thursday, December 31, 23:59 KST."
       },
       timeline: {
         label: "Program Timeline",
@@ -362,7 +362,7 @@
       },
       footer: {
         tagline: "SparkClaw Powered by SparkLabs AI",
-        links: { sparklabs: "SparkLabs", apply: "Get notified", contact: "Contact" },
+        links: { sparklabs: "SparkLabs", apply: "Apply", contact: "Contact" },
         copy: "© 2026 SparkLabs. All rights reserved."
       }
     }
@@ -407,6 +407,11 @@
 
     document.querySelectorAll('.lang-btn').forEach(btn => {
       btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang));
+    });
+
+    // Swap external apply links (Tally) to matching language
+    document.querySelectorAll('[data-href-ko][data-href-en]').forEach(a => {
+      a.setAttribute('href', lang === 'en' ? a.dataset.hrefEn : a.dataset.hrefKo);
     });
 
     // Swap Tally form to matching language
