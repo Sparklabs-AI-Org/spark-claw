@@ -35,6 +35,20 @@
     gtag('js', new Date());
     gtag('config', 'G-E8NGWGK18F', { send_page_view: true });
   </script>
+
+  <!-- Meta Pixel (커뮤니케이션본부 광고 계정 · SparkClaw 2기 광고 전환 측정). ID가 비어 있으면 아무것도 불러오지 않음 -->
+  <script>
+    window.META_PIXEL_ID = '1068704852937140';
+    if (window.META_PIXEL_ID) {
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+      document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', window.META_PIXEL_ID);
+      fbq('track', 'PageView');
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -54,7 +68,7 @@
       </a>
 
       <nav class="nav__links" aria-label="Primary">
-        <a href="https://tally.so/r/RWMo2J" data-href-ko="https://tally.so/r/RWMo2J" data-href-en="https://tally.so/r/9N75ME" target="_blank" rel="noopener" class="nav__cta" data-i18n="nav.cta">지원하기</a>
+        <a href="#apply" class="nav__cta" data-i18n="nav.cta">지원하기</a>
         <a href="#philosophy" data-i18n="nav.program">프로그램</a>
         <a href="#timeline" data-i18n="nav.timeline">일정</a>
         <a href="#news" data-i18n="nav.updates">소식</a>
@@ -101,7 +115,7 @@
           </p>
 
           <div class="hero__cta">
-            <a href="https://tally.so/r/RWMo2J" data-href-ko="https://tally.so/r/RWMo2J" data-href-en="https://tally.so/r/9N75ME" target="_blank" rel="noopener" class="btn btn--primary btn--xl" data-i18n="hero.ctaPrimary">2기 지원하기</a>
+            <a href="#apply" class="btn btn--primary btn--xl" data-i18n="hero.ctaPrimary">2기 지원하기</a>
             <a href="#philosophy" class="btn btn--ghost" data-i18n="hero.ctaSecondary">프로그램 철학 읽기 →</a>
           </div>
 
@@ -661,21 +675,46 @@
   <!-- Vercel Web Analytics (static HTML mode) -->
   <script defer src="/_vercel/insights/script.js"></script>
 
-  <!-- Tally form submission -> GA4 conversion event -->
+  <!-- 지원서 열람·제출 -> GA4 + Meta Pixel 이벤트 -->
   <script>
-    window.addEventListener('message', function (e) {
-      if (!e || !e.data) return;
-      var payload = typeof e.data === 'string' ? e.data : JSON.stringify(e.data);
-      if (payload.indexOf('Tally.FormSubmitted') > -1) {
-        if (typeof gtag === 'function') {
-          gtag('event', 'application_submitted', {
-            event_category: 'conversion',
-            event_label: 'SparkClaw Cohort 01 Application',
-            value: 1
-          });
-        }
+    (function () {
+      function metaTrack(type, name, params) {
+        if (typeof fbq === 'function') fbq(type, name, params || {});
       }
-    });
+      // 지원서 열람: #apply 지원서가 화면에 처음 보일 때 한 번
+      var applySection = document.getElementById('apply');
+      if (applySection && 'IntersectionObserver' in window) {
+        var seen = false;
+        new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting && !seen) {
+              seen = true;
+              obs.disconnect();
+              metaTrack('trackCustom', 'ApplyFormView', { cohort: '02' });
+              if (typeof gtag === 'function') gtag('event', 'apply_form_view', { cohort: '02' });
+            }
+          });
+        }, { threshold: 0.2 }).observe(applySection);
+      }
+      // 지원서 제출: Tally 임베드가 보내는 Tally.FormSubmitted
+      var submitted = false;
+      window.addEventListener('message', function (e) {
+        if (!e || !e.data || submitted) return;
+        if (e.origin && e.origin.indexOf('tally.so') === -1) return;
+        var payload = typeof e.data === 'string' ? e.data : JSON.stringify(e.data);
+        if (payload.indexOf('Tally.FormSubmitted') > -1) {
+          submitted = true;
+          if (typeof gtag === 'function') {
+            gtag('event', 'application_submitted', {
+              event_category: 'conversion',
+              event_label: 'SparkClaw Cohort 02 Application',
+              value: 1
+            });
+          }
+          metaTrack('track', 'SubmitApplication', { cohort: '02' });
+        }
+      });
+    })();
   </script>
 </body>
 </html>
