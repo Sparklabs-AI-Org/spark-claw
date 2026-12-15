@@ -185,7 +185,7 @@
       },
       footer: {
         tagline: "SparkClaw Powered by SparkLabs AI",
-        links: { sparklabs: "스파크랩", apply: "지원하기", contact: "문의하기" },
+        links: { sparklabs: "스파크랩", apply: "지원하기", contact: "문의하기", privacy: "개인정보 처리방침" },
         copy: "© 2026 SparkLabs. All rights reserved."
       }
     },
@@ -362,7 +362,7 @@
       },
       footer: {
         tagline: "SparkClaw Powered by SparkLabs AI",
-        links: { sparklabs: "SparkLabs", apply: "Apply", contact: "Contact" },
+        links: { sparklabs: "SparkLabs", apply: "Apply", contact: "Contact", privacy: "Privacy Policy (KR)" },
         copy: "© 2026 SparkLabs. All rights reserved."
       }
     }

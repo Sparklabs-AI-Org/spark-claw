@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FAFAF8" />
+  <title>개인정보 처리방침 — SparkClaw</title>
+  <meta name="description" content="SparkClaw 웹사이트와 프로그램 지원 과정에서 처리하는 개인정보와 행태정보(Meta 픽셀) 안내." />
+  <link rel="canonical" href="https://www.sparkclaw.co.kr/privacy" />
+  <meta name="robots" content="index, follow" />
+<link rel="icon" href="assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: "Pretendard Variable", "Apple SD Gothic Neo", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #FAFAF8;
+      color: #1a1a18;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    html[lang="en"] body { font-family: "Inter", "Pretendard Variable", system-ui, sans-serif; }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ===========
+       Top nav
+       =========== */
+    .nav {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(250, 250, 248, 0.85);
+      backdrop-filter: saturate(180%) blur(12px);
+      -webkit-backdrop-filter: saturate(180%) blur(12px);
+      border-bottom: 1px solid #E8E6DF;
+    }
+    .nav__inner {
+      max-width: 1100px; margin: 0 auto;
+      padding: 14px 28px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 24px;
+    }
+    .nav__brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      color: #111110; font-weight: 700;
+    }
+    .nav__brand img { width: 32px; height: 32px; }
+    .nav__wordmark {
+      font-family: "Poppins", "Pretendard Variable", sans-serif;
+      font-size: 16px; letter-spacing: 0.04em; font-weight: 700;
+    }
+    .nav__links { display: flex; gap: 24px; align-items: center; }
+    .nav__links a {
+      font-size: 14px; font-weight: 500; color: #5F5E5A;
+      transition: color 0.18s ease;
+    }
+    .nav__links a:hover { color: #BA7517; }
+    .nav__links a.is-active { color: #BA7517; font-weight: 600; }
+    .nav__cta {
+      display: inline-flex; align-items: center;
+      padding: 8px 16px; border-radius: 999px;
+      background: #111110; color: #FAFAF8;
+      font-size: 13px; font-weight: 600;
+      transition: background 0.18s ease;
+    }
+    .nav__cta:hover { background: #BA7517; }
+
+    @media (max-width: 720px) {
+      .nav__inner { padding: 12px 20px; gap: 14px; }
+      .nav__links { display: none; }
+    }
+
+    /* ===========
+       Page
+       =========== */
+    .page {
+      max-width: 1100px; margin: 0 auto;
+      padding: 72px 28px 96px;
+    }
+    @media (max-width: 720px) {
+      .page { padding: 48px 20px 72px; }
+    }
+
+    .legal { max-width: 760px; }
+    .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #BA7517; margin: 0 0 14px; }
+    .legal h1 { font-family: "Poppins", "Pretendard Variable", sans-serif; font-size: clamp(30px, 4.5vw, 44px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; color: #111110; margin: 0 0 12px; word-break: keep-all; }
+    .legal .updated { font-size: 13px; color: #888780; margin: 0 0 32px; }
+    .legal .intro { font-size: 16px; color: #3d3c38; margin: 0 0 40px; word-break: keep-all; }
+    .legal h2 { font-size: 19px; font-weight: 700; color: #111110; margin: 44px 0 12px; padding-top: 20px; border-top: 1px solid #E8E6DF; word-break: keep-all; }
+    .legal p, .legal li { font-size: 15px; color: #3d3c38; word-break: keep-all; }
+    .legal ul { padding-left: 20px; margin: 8px 0 16px; }
+    .legal li { margin-bottom: 6px; }
+    .legal strong { color: #111110; }
+    .legal a { color: #BA7517; font-weight: 600; }
+    .legal a:hover { text-decoration: underline; }
+    .table-wrap { overflow-x: auto; margin: 12px 0 16px; }
+    .legal table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 14px; }
+    .legal th, .legal td { border: 1px solid #E8E6DF; padding: 10px 12px; text-align: left; vertical-align: top; color: #3d3c38; word-break: keep-all; }
+    .legal th { background: #F3F2ED; color: #111110; font-weight: 600; }
+    .footer {
+      border-top: 1px solid #E8E6DF;
+      padding: 36px 28px;
+      text-align: center;
+      font-size: 13px; color: #888780;
+    }
+    .footer a {
+      color: #BA7517; font-weight: 600;
+    }
+    .footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="/" class="nav__brand" aria-label="SparkClaw home">
+        <img src="assets/mascot-sm.png" alt="" width="32" height="32" />
+        <span class="nav__wordmark">SPARKCLAW</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="/#philosophy">Philosophy</a>
+        <a href="/#process">Process</a>
+        <a href="/#about">About</a>
+        <a href="/insights">Insights</a>
+      </nav>
+      <a href="/#apply" class="nav__cta">지원하기</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <article class="legal">
+      <p class="eyebrow">Legal</p>
+      <h1>개인정보 처리방침</h1>
+      <p class="updated">시행일 · 2026년 12월 15일</p>
+      <p class="intro">SparkLabs Korea(이하 “회사”)는 「개인정보 보호법」 등 관련 법령을 지키며, SparkClaw 웹사이트(www.sparkclaw.co.kr)와 SparkClaw 프로그램 지원 과정에서 처리하는 개인정보를 아래와 같이 안내합니다.</p>
+
+      <h2>1. 처리하는 개인정보 항목</h2>
+      <ul>
+        <li><strong>프로그램 지원서 제출 시</strong> — 필수: 이메일 주소, 성명, 회사명, 서비스명, 사업 내용과 진행 상황, 시연 영상 링크 등 지원서 필수 문항 / 선택: 팀원 정보(성명·직함·경력), 홈페이지·포트폴리오 링크, 사업계획서 등 첨부 자료</li>
+        <li><strong>사전 알림 신청 시</strong> — 이메일 주소 등 신청 양식에 입력한 정보</li>
+        <li><strong>웹사이트 이용 시 자동 수집</strong> — 접속 기록, IP 주소, 브라우저·기기 정보, 쿠키, 방문 페이지와 지원서 열람·제출 여부 등 이용 기록(행태정보)</li>
+      </ul>
+
+      <h2>2. 처리 목적</h2>
+      <ul>
+        <li>SparkClaw 프로그램 지원서 접수, 심사, 선발과 결과 안내</li>
+        <li>프로그램 일정과 모집 안내(알림 신청자)</li>
+        <li>웹사이트 이용 통계 분석과 서비스 개선</li>
+        <li>온라인 광고의 성과 측정과 맞춤형 광고 제공(아래 6항)</li>
+      </ul>
+
+      <h2>3. 보유 및 이용 기간</h2>
+      <ul>
+        <li>지원서와 심사 기록 — 심사 종료 후 5년(선발 여부와 관계없이)</li>
+        <li>알림 신청 정보 — 수신 거부 또는 삭제 요청 시까지</li>
+        <li>접속 기록·쿠키 — 1년</li>
+      </ul>
+      <p>보유 기간이 끝나거나 처리 목적이 달성되면 지체 없이 파기합니다. 다른 법령에 따라 보관해야 하는 경우에는 그 기간 동안 보관합니다.</p>
+
+      <h2>4. 제3자 제공</h2>
+      <p>회사는 정보주체의 동의가 있거나 법령에 특별한 규정이 있는 경우를 제외하고 개인정보를 제3자에게 제공하지 않습니다.</p>
+
+      <h2>5. 처리 위탁 및 국외 이전</h2>
+      <p>회사는 원활한 업무 처리를 위해 아래 업체에 개인정보 처리를 맡기고 있으며, 일부는 국외에서 처리됩니다.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>받는 자</th><th>국가</th><th>항목</th><th>목적</th><th>보유 기간</th></tr></thead>
+          <tbody>
+            <tr><td>Tally BV</td><td>벨기에</td><td>지원서·알림 신청 입력 정보</td><td>지원서와 신청 양식 운영</td><td>위탁 계약 종료 또는 회사의 삭제 시까지</td></tr>
+            <tr><td>(주)스티비</td><td>대한민국</td><td>이메일 주소, 성명</td><td>안내 메일 발송</td><td>위탁 계약 종료 시까지</td></tr>
+            <tr><td>Vercel Inc.</td><td>미국</td><td>접속 기록</td><td>웹사이트 호스팅과 방문 통계</td><td>1년 이내</td></tr>
+            <tr><td>Google LLC (Google Analytics)</td><td>미국</td><td>쿠키, 이용 기록</td><td>이용 통계 분석</td><td>Google 정책과 회사 설정에 따름</td></tr>
+            <tr><td>Meta Platforms, Inc. (Meta 픽셀)</td><td>미국</td><td>쿠키, IP 주소, 기기 정보, 이용 기록</td><td>광고 성과 측정, 맞춤형 광고</td><td>Meta 정책에 따름</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>국외 이전은 웹사이트를 이용하거나 양식을 제출할 때 네트워크를 통해 이루어집니다. 국외 이전을 원하지 않으시면 6항의 방법으로 쿠키를 거부하거나 아래 연락처로 알려 주세요. 다만 지원서는 Tally를 통해서만 접수하고 있어, 지원에 필요한 정보의 국외 처리를 거부하시면 지원이 어려울 수 있습니다.</p>
+
+      <h2>6. 행태정보의 수집·이용과 거부 방법</h2>
+      <p>회사는 SparkClaw 모집 광고의 성과를 측정하고 관심 있는 분께 광고를 보여 드리기 위해 웹사이트에 Meta 픽셀을 설치하고 있습니다.</p>
+      <ul>
+        <li><strong>수집하는 행태정보</strong> — 웹사이트 방문, 지원서 영역 열람, 지원서 제출 여부, 방문 일시</li>
+        <li><strong>수집 방법</strong> — 웹사이트를 방문할 때 Meta 픽셀이 쿠키 등을 통해 자동으로 수집</li>
+        <li><strong>행태정보를 수집하는 제3자</strong> — Meta Platforms, Inc.(Facebook·Instagram 운영사)</li>
+        <li><strong>이용 목적</strong> — 광고 성과 측정, 광고를 본 분과 웹사이트 방문자에게 광고 노출</li>
+        <li><strong>보유 기간</strong> — 회사는 행태정보를 따로 보관하지 않으며, Meta가 자사 정책에 따라 보관합니다.</li>
+        <li>지원서에 입력하신 내용(성명, 이메일, 사업 내용 등)은 Meta로 전송하지 않습니다.</li>
+      </ul>
+      <p><strong>거부 방법</strong></p>
+      <ul>
+        <li>브라우저 설정에서 쿠키 차단(예: Chrome 설정 → 개인정보 보호 및 보안 → 서드 파티 쿠키)</li>
+        <li>Facebook·Instagram의 계정 센터 → 광고 기본 설정에서 파트너 활동 기반 광고 끄기</li>
+        <li>휴대폰 설정에서 광고 추적 제한(iOS: 설정 → 개인정보 보호 및 보안 → 추적, Android: 설정 → 개인정보 보호 → 광고)</li>
+      </ul>
+
+      <h2>7. 정보주체의 권리</h2>
+      <p>정보주체는 언제든지 개인정보 열람, 정정, 삭제, 처리 정지, 동의 철회를 요청할 수 있습니다. 아래 연락처로 요청하시면 본인 확인 후 지체 없이 조치합니다.</p>
+
+      <h2>8. 안전성 확보 조치</h2>
+      <p>회사는 접근 권한 최소화와 담당자 지정, 전송 구간 암호화(HTTPS), 접근 기록 보관 등 개인정보를 안전하게 처리하기 위한 조치를 하고 있습니다.</p>
+
+      <h2>9. 개인정보 보호책임자와 문의처</h2>
+      <ul>
+        <li><strong>개인정보 보호책임자</strong> — SparkLabs Korea 커뮤니케이션본부</li>
+        <li><strong>문의</strong> — <a href="mailto:batch@sparklabs.co.kr">batch@sparklabs.co.kr</a></li>
+        <li><strong>주소</strong> — 서울특별시 강남구 역삼로 180, 마루180 2-3층</li>
+      </ul>
+      <p>개인정보 침해에 대한 신고와 상담은 개인정보침해신고센터(<a href="https://privacy.kisa.or.kr" target="_blank" rel="noopener">privacy.kisa.or.kr</a>, 국번 없이 118), 개인정보분쟁조정위원회(<a href="https://www.kopico.go.kr" target="_blank" rel="noopener">www.kopico.go.kr</a>, 1833-6972)에도 하실 수 있습니다.</p>
+
+      <h2>10. 처리방침의 변경</h2>
+      <p>이 처리방침은 2026년 12월 15일부터 적용됩니다. 내용이 바뀌면 이 페이지를 통해 알립니다.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    © 2026 SparkLabs.  <a href="/">SparkClaw 홈으로 ↗</a>
+  </footer>
+
+</body>
+</html>
