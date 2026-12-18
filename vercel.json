@@ -6,16 +6,40 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
       ]
     },
     {
       "source": "/(styles\\.css|script\\.js|favicon\\.svg)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, must-revalidate"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/jimmy",
+      "destination": "https://www.sparkclaw.co.kr/?utm_source=linkedin&utm_medium=founder_post&utm_campaign=sparkclaw2&utm_content=jimmy",
+      "permanent": false
+    },
+    {
+      "source": "/eugene",
+      "destination": "https://www.sparkclaw.co.kr/?utm_source=linkedin&utm_medium=founder_post&utm_campaign=sparkclaw2&utm_content=eugene",
+      "permanent": false
     }
   ]
 }
