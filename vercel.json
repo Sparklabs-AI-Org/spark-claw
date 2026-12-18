@@ -40,6 +40,11 @@
       "source": "/eugene",
       "destination": "https://www.sparkclaw.co.kr/?utm_source=linkedin&utm_medium=founder_post&utm_campaign=sparkclaw2&utm_content=eugene",
       "permanent": false
+    },
+    {
+      "source": "/hanjoo",
+      "destination": "https://www.sparkclaw.co.kr/?utm_source=founder_social&utm_medium=founder_post&utm_campaign=sparkclaw2&utm_content=hanjoo",
+      "permanent": false
     }
   ]
 }
